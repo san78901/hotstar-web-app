@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./main.ts"></script>
+    <title>Hotstar Web App</title>
+  </head>
+  <body>
+    <nav>
+      <img src="./img/logo.svg" alt="Disney | Hotstar" />
+      <div class="search_section">
+        <input type="search" id="search_input" />
+        <button class="nav_btn" id="search_btn">search</button>
+      </div>
+    </nav>
+
+    <section id="section_showcase">
+      <div id="showcase_section"></div>
+      <div class="btn">
+        <button id="prev_btn" class="prevBtn">&lt;</button>
+        <button id="next_btn" class="nextBtn">&gt;</button>
+      </div>
+    </section>
+
+    <main>
+      <section id="movies_section">
+        <h2 class="title">Movies</h2>
+        <div id="section_movies"></div>
+        <div class="movies_section-btn">
+          <button class="movieBtn" id="prevMoviesBtn">&lt;</button>
+          <button class="movieBtn" id="nextMoviesBtn">&gt;</button>
+        </div>
+      </section>
+
+      <section id="tvShows_section">
+        <h2 class="title">TV Shows</h2>
+        <div id="section_tvShows"></div>
+        <div class="movies_section-btn">
+          <button class="movieBtn" id="prevTvshowsBtn">&lt;</button>
+          <button class="movieBtn" id="nextTvshowsBtn">&gt;</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

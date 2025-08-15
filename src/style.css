@@ -1,0 +1,301 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background-ui: #0f1014;
+  --text-grey_color: #8f8f91;
+  --text-white-color: #fff;
+  --btn-primary-color: #ffcc75;
+  --btn-light-color: #ffcc7547;
+}
+
+html {
+  font-size: 17px;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  background-color: var(--background-ui);
+  color: var(--text-grey_color);
+}
+
+nav {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  width: 100%;
+  height: 80px;
+  background-color: var(--background-ui);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+nav #search_input {
+  outline: none;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  border-radius: 0.4rem;
+  margin-right: 0.4rem;
+}
+
+nav .nav_btn {
+  outline: none;
+  border: 1px solid var(--btn-primary-color);
+  background-color: var(--btn-light-color);
+  color: var(--text-white-color);
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media screen and (160px <= width <= 700px) {
+  nav {
+    height: 50px;
+  }
+
+  nav img {
+    height: 80%;
+  }
+
+  nav .nav_btn {
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+
+  nav #search_input {
+    font-size: 12px;
+    padding: 0.3rem 0.7rem;
+  }
+}
+
+/* * #section_showcase */
+#section_showcase {
+  padding: 10px;
+  margin-top: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+#showcase_section {
+  display: flex;
+  overflow-x: hidden;
+  width: calc(100% - 10px);
+  margin: 0 auto;
+}
+
+#showcase_section .showcase_card {
+  margin: 5px;
+  position: relative;
+  inset: 0;
+}
+
+.showcase_card .showcase_card-content {
+  padding: 10px;
+  position: absolute;
+  bottom: 1%;
+  right: 0%;
+  left: 0%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.showcase_card-content a {
+  display: block;
+  cursor: pointer;
+  color: var(--text-white-color);
+  transition: all 0.4s ease-in;
+  text-decoration: none;
+}
+
+.showcase_card-content a:hover {
+  text-decoration: underline;
+}
+
+#section_showcase .btn {
+  position: absolute;
+  z-index: 2;
+  right: 2%;
+}
+
+#section_showcase .prevBtn,
+.nextBtn {
+  padding: 10px;
+  outline: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: var(--btn-primary-color);
+  box-shadow: 1px 1px 4px 0px rgb(255, 255, 255);
+}
+
+@media screen and (160px <= width <= 700px) {
+  #section_showcase {
+    padding: 0px;
+    margin-top: 3rem;
+    position: relative;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  #section_showcase .showcase_card {
+    margin: 2px;
+  }
+
+  .showcase_card-content {
+    padding: 5px;
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+    left: 0%;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+
+  .showcase_card a {
+    font-size: 8px;
+  }
+
+  .showcase_card small,
+  p {
+    display: none;
+  }
+
+  #section_showcase .prevBtn,
+  .nextBtn {
+    padding: 2px 4px;
+  }
+}
+
+@media screen and (700px <= width <= 800px) {
+  .showcase_card a {
+    font-size: 12px;
+  }
+
+  .showcase_card small,
+  p {
+    display: none;
+  }
+}
+
+/* #movies_section  */
+
+main {
+  margin-bottom: 3rem;
+}
+
+.title {
+  color: var(--text-white-color);
+  padding: 0 0.4rem 0 0.4rem;
+}
+
+.movies_section-btn {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.movieBtn {
+  padding: 0.7rem;
+  background-color: var(--btn-primary-color);
+  outline: none;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 1px 1px 4px 0px rgb(255, 255, 255);
+  cursor: pointer;
+  margin: 0.3rem;
+}
+
+#section_movies,
+#section_tvShows {
+  display: flex;
+  margin: 0.5rem;
+  overflow-x: hidden;
+  padding: 1.3rem 1rem;
+  overflow-y: hidden;
+}
+
+#section_movies .movies_card,
+#section_tvShows .tvshows_card {
+  margin-right: 0.4rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+.movies_card a,
+.tvshows_card a {
+  display: none;
+}
+
+.movies_card:hover,
+.tvshows_card:hover {
+  scale: 1.2;
+}
+
+.movies_card:hover a,
+.tvshows_card:hover a {
+  display: block;
+  position: absolute;
+  bottom: 0%;
+  right: 0%;
+  left: 0%;
+  color: white;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 0.5rem;
+}
+
+@media screen and (160px <= width <= 800px) {
+  .title {
+    color: var(--text-white-color);
+    padding: 0 0.4rem;
+    font-size: 14px;
+    margin-top: 0.4rem;
+  }
+
+  .movieBtn {
+    padding: 0.4rem;
+  }
+
+  #section_movies,
+  #section_tvShows {
+    margin: 0.2rem 0.1rem;
+    padding: 0.2rem 0 0.2rem 0.2rem;
+  }
+
+  .movies_card,
+  .tvshows_card {
+    position: relative;
+    inset: 0;
+  }
+
+  .movies_card a,
+  .tvshows_card a {
+    display: block;
+    position: absolute;
+    bottom: 7px;
+    right: 0px;
+    left: 0px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: var(--text-white-color);
+    padding: 5px;
+    font-size: 8px;
+  }
+}
